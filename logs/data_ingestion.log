@@ -1,3 +1,0 @@
-2026-12-02 12:04:45,460 - data_ingestion - DEBUG - Data loaded from https://raw.githubusercontent.com/vikashishere/Datasets/main/spam.csv
-2026-12-02 12:04:45,463 - data_ingestion - DEBUG - Data preprocessing completed
-2026-12-02 12:04:45,487 - data_ingestion - DEBUG - Train and test data saved to ./data\raw
