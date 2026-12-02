@@ -1,0 +1,20 @@
+2026-12-02 12:12:47,060 - data_preprocessing - DEBUG - Data loaded properly
+2026-12-02 12:12:47,061 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2026-12-02 12:12:47,124 - data_preprocessing - DEBUG - Target column encoded
+2026-12-02 12:12:47,126 - data_preprocessing - DEBUG - Duplicates removed
+2026-12-02 12:15:12,691 - data_preprocessing - DEBUG - Text column transformed
+2026-12-02 12:15:12,692 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2026-12-02 12:15:12,694 - data_preprocessing - DEBUG - Target column encoded
+2026-12-02 12:15:12,696 - data_preprocessing - DEBUG - Duplicates removed
+2026-12-02 12:15:58,952 - data_preprocessing - DEBUG - Text column transformed
+2026-12-02 12:15:58,973 - data_preprocessing - DEBUG - Processed data saved to ./data\interim
+2026-12-02 15:49:50,631 - data_preprocessing - DEBUG - Data loaded properly
+2026-12-02 15:49:50,631 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2026-12-02 15:49:50,698 - data_preprocessing - DEBUG - Target column encoded
+2026-12-02 15:49:50,701 - data_preprocessing - DEBUG - Duplicates removed
+2026-12-02 15:52:38,282 - data_preprocessing - DEBUG - Text column transformed
+2026-12-02 15:52:38,284 - data_preprocessing - DEBUG - Starting preprocessing for DataFrame
+2026-12-02 15:52:38,286 - data_preprocessing - DEBUG - Target column encoded
+2026-12-02 15:52:38,287 - data_preprocessing - DEBUG - Duplicates removed
+2026-12-02 15:53:38,607 - data_preprocessing - DEBUG - Text column transformed
+2026-12-02 15:53:38,623 - data_preprocessing - DEBUG - Processed data saved to ./data\interim
